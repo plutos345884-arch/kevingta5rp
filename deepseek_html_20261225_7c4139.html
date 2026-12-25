@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Kaneki Ken — @kevinkiyvskiy</title>
+
+<meta name="description" content="Kaneki Ken — Telegram, TikTok, YouTube, Twitch, GTA 5 RP. Олег, Украина → Швейцария, 18 лет.">
+<meta name="theme-color" content="#070709">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kaneki Ken — @kevinkiyvskiy">
+<meta property="og:description" content="Telegram • TikTok • YouTube • Twitch • GTA 5 RP. Стиль Tokyo Ghoul.">
+<meta property="og:url" content="https://example.com/">
+<meta property="og:image" content="preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kaneki Ken — @kevinkiyvskiy">
+<meta name="twitter:description" content="Telegram • TikTok • YouTube • Twitch • GTA 5 RP">
+<meta name="twitter:image" content="preview.jpg">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070709'/%3E%3Cpath d='M32 6 Q18 14 15 30 Q12 44 15 54 L22 54 Q22 44 26 34 Q28 26 32 22 Q36 26 38 34 Q42 44 42 54 L49 54 Q52 44 49 30 Q46 14 32 6Z' fill='%23fff'/%3E%3Cpath d='M32 24 Q20 28 18 42 Q17 52 24 58 Q28 60 32 60 Q36 60 40 58 Q47 52 46 42 Q44 28 32 24Z' fill='%23050507'/%3E%3Cellipse cx='23' cy='42' rx='4' ry='3' fill='%23e11d2e'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --red:#e11d2e;
+    --red-soft:#ff3b4e;
+    --green:#8fce00;
+    --green-soft:#a8e00a;
+    --bg:#070709;
+    --card-border:rgba(255,255,255,.07);
+    --card-bg-top:rgba(20,20,25,.88);
+    --card-bg-bottom:rgba(9,9,12,.94);
+  }
+
+  html,body{min-height:100%;}
+  body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    background:var(--bg);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    min-height:100vh;padding:24px;overflow-x:hidden;position:relative;
+  }
+  body::before{
+    content:'';position:fixed;inset:0;pointer-events:none;
+    background:
+      radial-gradient(900px 600px at 50% -10%, rgba(225,29,46,.25), transparent 60%),
+      radial-gradient(700px 500px at 105% 105%, rgba(225,29,46,.14), transparent 60%),
+      radial-gradient(700px 500px at -5% 95%, rgba(120,0,20,.18), transparent 60%);
+    z-index:-2;
+  }
+  body::after{
+    content:'';position:fixed;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+    background-size:48px 48px;
+    -webkit-mask-image:radial-gradient(circle at 50% 40%, #000 0%, transparent 75%);
+    mask-image:radial-gradient(circle at 50% 40%, #000 0%, transparent 75%);
+    z-index:-1;
+  }
+
+  .orb{position:fixed;border-radius:50%;filter:blur(70px);background:var(--red);opacity:.16;pointer-events:none;z-index:-1;}
+  .orb.o1{width:280px;height:280px;top:-60px;left:-60px;animation:float1 12s ease-in-out infinite;}
+  .orb.o2{width:220px;height:220px;bottom:-40px;right:-40px;animation:float2 15s ease-in-out infinite;}
+  .orb.o3{width:160px;height:160px;top:55%;left:8%;animation:float1 18s ease-in-out infinite reverse;}
+  @keyframes float1{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(30px,40px) scale(1.15);}}
+  @keyframes float2{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(-40px,-30px) scale(1.1);}}
+
+  .card{
+    position:relative;width:100%;max-width:520px;padding:46px 28px 32px;border-radius:28px;
+    background:linear-gradient(180deg, var(--card-bg-top), var(--card-bg-bottom));
+    border:1px solid var(--card-border);
+    box-shadow:
+      0 30px 80px rgba(0,0,0,.75),
+      0 0 0 1px rgba(225,29,46,.05) inset,
+      0 0 70px rgba(225,29,46,.09);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    overflow:hidden;
+    animation:cardIn .9s cubic-bezier(.2,.8,.2,1) backwards;
+    will-change:transform;
+  }
+  .card::before{
+    content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:65%;height:1px;background:linear-gradient(90deg,transparent,var(--red-soft),transparent);
+    animation:pulseLine 3s ease-in-out infinite;
+  }
+  @keyframes pulseLine{0%,100%{opacity:.55;}50%{opacity:1;}}
+  .card::after{
+    content:'';position:absolute;top:-120px;left:-120px;width:260px;height:260px;border-radius:50%;
+    background:radial-gradient(circle,rgba(225,29,46,.18),transparent 70%);pointer-events:none;
+  }
+  @keyframes cardIn{from{opacity:0;transform:translateY(30px) scale(.97);}to{opacity:1;transform:translateY(0) scale(1);}}
+
+  .corner{
+    position:absolute;width:22px;height:22px;
+    border-color:var(--red);border-style:solid;border-width:0;
+    opacity:.65;pointer-events:none;z-index:5;
+    filter:drop-shadow(0 0 6px rgba(225,29,46,.7));
+  }
+  .corner.tl{top:14px;left:14px;border-top-width:2px;border-left-width:2px;border-top-left-radius:4px;}
+  .corner.tr{top:14px;right:14px;border-top-width:2px;border-right-width:2px;border-top-right-radius:4px;}
+  .corner.bl{bottom:14px;left:14px;border-bottom-width:2px;border-left-width:2px;border-bottom-left-radius:4px;}
+  .corner.br{bottom:14px;right:14px;border-bottom-width:2px;border-right-width:2px;border-bottom-right-radius:4px;}
+
+  .watermark-mask{
+    position:absolute;bottom:-40px;right:-40px;width:240px;height:320px;
+    opacity:.13;filter:blur(1.5px);pointer-events:none;
+    transform:rotate(-10deg);z-index:0;
+  }
+  .watermark-mask .eye{animation:eyePulse 2.6s ease-in-out infinite;}
+  @keyframes eyePulse{0%,100%{opacity:.55;}50%{opacity:1;}}
+
+  .sound-toggle{
+    position:absolute;top:14px;right:14px;z-index:10;
+    width:34px;height:34px;border-radius:50%;
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+    color:#7a7a85;cursor:pointer;display:grid;place-items:center;
+    transition:all .25s;padding:0;
+  }
+  .sound-toggle:hover{color:var(--red-soft);border-color:rgba(225,29,46,.5);background:rgba(225,29,46,.08);box-shadow:0 0 14px rgba(225,29,46,.35);}
+  .sound-toggle svg{width:16px;height:16px;fill:currentColor;}
+  .sound-toggle .off-icon{display:none;}
+  .sound-toggle.muted .on-icon{display:none;}
+  .sound-toggle.muted .off-icon{display:block;}
+
+  .avatar-wrap{position:relative;width:130px;height:130px;margin:0 auto 20px;z-index:1;}
+  .avatar-wrap::before{
+    content:'';position:absolute;inset:-9px;border-radius:50%;
+    background:conic-gradient(from 0deg, transparent, var(--red-soft), transparent 62%);
+    animation:spin 6s linear infinite;filter:blur(2px);opacity:.85;
+  }
+  .avatar-wrap::after{
+    content:'';position:absolute;inset:0;border-radius:50%;
+    box-shadow:0 0 34px rgba(225,29,46,.55), 0 0 70px rgba(225,29,46,.25);
+    pointer-events:none;z-index:3;
+  }
+  @keyframes spin{to{transform:rotate(360deg);}}
+  .avatar{
+    position:relative;z-index:2;width:100%;height:100%;border-radius:50%;
+    overflow:hidden;border:2px solid rgba(255,255,255,.12);
+    background:radial-gradient(circle at 50% 30%, #2a0d12, #0b0b0d 70%);
+  }
+  .avatar .mask-svg{position:absolute;inset:0;width:100%;height:100%;z-index:1;}
+  .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;}
+  .avatar .mask-svg .eye{animation:eyePulse 2.6s ease-in-out infinite;}
+
+  .name{
+    position:relative;z-index:1;
+    font-family:'Cinzel',serif;font-weight:900;font-size:30px;letter-spacing:2px;
+    text-align:center;background:linear-gradient(180deg,#ffffff 35%, #ff6b78 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 0 26px rgba(225,29,46,.35));
+  }
+  .handle{
+    position:relative;z-index:1;
+    text-align:center;color:#8a8a93;font-size:12.5px;letter-spacing:3.5px;
+    text-transform:uppercase;margin:8px auto 0;font-weight:600;
+    cursor:pointer;transition:color .25s, background .25s;user-select:none;
+    padding:5px 12px;display:table;border-radius:8px;
+  }
+  .handle:hover{color:var(--red-soft);text-shadow:0 0 12px rgba(255,59,78,.5);background:rgba(225,29,46,.06);}
+
+  /* ===== ВКЛАДКИ ===== */
+  .tabs{
+    position:relative;z-index:1;
+    display:flex;margin:26px 0 22px;
+    padding:5px;border-radius:14px;
+    background:rgba(255,255,255,.025);
+    border:1px solid rgba(255,255,255,.06);
+  }
+  .tab-slider{
+    position:absolute;
+    top:5px;bottom:5px;left:0;
+    width:0;
+    border-radius:10px;
+    background:linear-gradient(180deg, rgba(225,29,46,.32), rgba(225,29,46,.12));
+    box-shadow:
+      0 0 0 1px rgba(225,29,46,.45),
+      0 8px 24px rgba(225,29,46,.3),
+      0 0 24px rgba(225,29,46,.35);
+    transition:transform .45s cubic-bezier(.2,.8,.2,1), width .45s cubic-bezier(.2,.8,.2,1), background .35s, box-shadow .35s;
+    z-index:0;pointer-events:none;
+    will-change:transform,width;
+  }
+  .tabs.green .tab-slider{
+    background:linear-gradient(180deg, rgba(143,206,0,.35), rgba(143,206,0,.12));
+    box-shadow:
+      0 0 0 1px rgba(143,206,0,.5),
+      0 8px 24px rgba(143,206,0,.3),
+      0 0 24px rgba(143,206,0,.4);
+  }
+  .tab{
+    flex:1;padding:10px 4px;border:none;background:transparent;
+    color:#8a8a93;font-family:'Inter',sans-serif;font-weight:700;
+    font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;
+    cursor:pointer;border-radius:10px;position:relative;
+    transition:color .35s;
+    white-space:nowrap;
+    display:flex;flex-direction:column;align-items:center;gap:4px;
+    z-index:1;
+    -webkit-tap-highlight-color:transparent;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .tab .tab-icon{
+    width:17px;height:17px;fill:currentColor;
+    transition:transform .35s cubic-bezier(.2,.8,.2,1), filter .35s, color .35s;
+  }
+  .tab:hover{color:#d0d0d8;}
+  .tab:hover .tab-icon{transform:scale(1.1);}
+  .tab:focus-visible{outline:1px solid var(--red-soft);outline-offset:2px;}
+  .tab.active{color:#fff;text-shadow:0 0 12px rgba(255,59,78,.85);}
+  .tab.active .tab-icon{
+    color:var(--red-soft);
+    filter:drop-shadow(0 0 8px rgba(255,59,78,.9));
+    transform:scale(1.08);
+  }
+  .tabs.green .tab.active{text-shadow:0 0 12px rgba(143,206,0,.85);}
+  .tabs.green .tab.active .tab-icon{
+    color:var(--green-soft);
+    filter:drop-shadow(0 0 8px rgba(143,206,0,.9));
+  }
+
+  .panel{display:none;position:relative;z-index:1;}
+  .panel.active{display:block;animation:panelIn .45s cubic-bezier(.2,.8,.2,1);}
+  @keyframes panelIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+
+  .quote{
+    text-align:center;font-style:italic;color:#a5a5b0;
+    font-size:13.5px;line-height:1.65;margin:0 auto 22px;max-width:380px;padding:0 10px;
+  }
+  .quote::before,.quote::after{
+    content:'';display:block;width:40px;height:1px;margin:10px auto;
+    background:linear-gradient(90deg,transparent,var(--red),transparent);opacity:.7;
+  }
+
+  .links{display:flex;flex-direction:column;gap:12px;}
+  .link{
+    position:relative;display:flex;align-items:center;gap:14px;padding:15px 17px;
+    border-radius:16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
+    color:#e8e8ee;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.4px;
+    overflow:hidden;cursor:pointer;
+    transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s,background .3s;
+    -webkit-tap-highlight-color:transparent;
+    will-change:transform;
+  }
+  .link:focus-visible{outline:1px solid var(--red-soft);outline-offset:2px;}
+  .link::before{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(90deg, rgba(225,29,46,.22), transparent 65%);
+    opacity:0;transition:opacity .3s;pointer-events:none;
+  }
+  .link:hover{
+    transform:translateY(-2px) translateX(5px);
+    border-color:rgba(225,29,46,.55);background:rgba(225,29,46,.06);
+    box-shadow:0 12px 34px rgba(225,29,46,.24), 0 0 0 1px rgba(225,29,46,.16);
+  }
+  .link:hover::before{opacity:1;}
+  .link:active{transform:translateY(0) translateX(3px) scale(.98);}
+  .link .icon{
+    position:relative;z-index:1;width:22px;height:22px;flex:0 0 22px;
+    fill:currentColor;color:var(--red-soft);transition:transform .3s, filter .3s;
+  }
+  .link:hover .icon{transform:scale(1.12);filter:drop-shadow(0 0 9px rgba(255,59,78,.95));}
+  .link .label{position:relative;z-index:1;flex:1;}
+  .link .label small{
+    display:block;font-size:10.5px;font-weight:400;letter-spacing:1.2px;
+    text-transform:uppercase;color:#6e6e7a;margin-top:2px;
+  }
+  .link .arrow{
+    position:relative;z-index:1;color:#55555f;font-size:18px;line-height:1;
+    transition:transform .3s, color .3s;
+  }
+  .link:hover .arrow{color:var(--red-soft);transform:translateX(4px);}
+
+  .link.gta .icon{color:var(--green-soft);}
+  .link.gta::before{background:linear-gradient(90deg, rgba(143,206,0,.22), transparent 65%);}
+  .link.gta:hover{
+    border-color:rgba(143,206,0,.55);background:rgba(143,206,0,.06);
+    box-shadow:0 12px 34px rgba(143,206,0,.24), 0 0 0 1px rgba(143,206,0,.18);
+  }
+  .link.gta:hover .icon{filter:drop-shadow(0 0 9px rgba(143,206,0,.95));}
+  .link.gta:hover .arrow{color:var(--green-soft);}
+
+  .link .ripple{
+    position:absolute;border-radius:50%;background:rgba(225,29,46,.4);
+    width:20px;height:20px;margin:-10px 0 0 -10px;
+    transform:scale(0);pointer-events:none;z-index:0;
+    animation:rippleAnim .6s ease-out forwards;
+  }
+  .link.gta .ripple{background:rgba(143,206,0,.4);}
+  @keyframes rippleAnim{to{transform:scale(8);opacity:0;}}
+
+  /* ===== GTA 5 RP PANEL ===== */
+  .gtarp-hero{
+    position:relative;
+    text-align:center;
+    padding:18px 0 22px;
+    margin-bottom:16px;
+  }
+  .gtarp-hero::before{
+    content:'';
+    position:absolute;
+    top:0;left:50%;transform:translateX(-50%);
+    width:90%;height:180px;
+    background:radial-gradient(ellipse at center, rgba(143,206,0,.2), transparent 70%);
+    pointer-events:none;z-index:-1;
+  }
+
+  .gtarp-logo{
+    display:inline-block;
+    text-align:center;
+    position:relative;
+    filter:drop-shadow(0 6px 16px rgba(0,0,0,.75));
+    padding:6px 14px;
+  }
+  .gtarp-logo-top{
+    font-family:Georgia,'Times New Roman',serif;
+    font-style:italic;font-weight:900;
+    font-size:14px;
+    color:#fff;
+    letter-spacing:3.5px;
+    text-transform:lowercase;
+    margin-bottom:-6px;
+    display:block;
+    text-shadow:0 2px 8px rgba(0,0,0,.9);
+  }
+  .gtarp-logo-main{
+    display:inline-flex;
+    align-items:baseline;
+    font-family:Georgia,'Times New Roman',serif;
+    font-style:italic;
+    font-weight:900;
+    line-height:.82;
+    transform:skew(-8deg);
+  }
+  .gtarp-5{
+    font-size:92px;
+    background:linear-gradient(180deg, #d4ff5c 0%, #8fce00 45%, #4a7a00 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 0 26px rgba(143,206,0,.65));
+  }
+  .gtarp-rp{
+    font-size:46px;
+    color:#fff;
+    margin-left:6px;
+    letter-spacing:-2px;
+    text-shadow:0 2px 10px rgba(0,0,0,.9);
+  }
+
+  .gtarp-tagline{
+    color:var(--green-soft);
+    font-size:11.5px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    margin-top:14px;
+    font-weight:700;
+    text-shadow:0 0 12px rgba(143,206,0,.5);
+  }
+
+  .gtarp-info{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .gtarp-card{
+    padding:14px 16px;
+    border-radius:14px;
+    background:linear-gradient(180deg, rgba(143,206,0,.05), rgba(143,206,0,.01));
+    border:1px solid rgba(143,206,0,.16);
+    transition:border-color .3s, background .3s, transform .3s;
+  }
+  .gtarp-card:hover{
+    border-color:rgba(143,206,0,.45);
+    background:linear-gradient(180deg, rgba(143,206,0,.09), rgba(143,206,0,.02));
+    transform:translateX(3px);
+  }
+  .gtarp-card h3{
+    font-family:'Cinzel',serif;
+    font-weight:700;
+    font-size:11.5px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--green-soft);
+    margin-bottom:8px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    text-shadow:0 0 10px rgba(143,206,0,.4);
+  }
+  .gtarp-card h3::before{
+    content:'';
+    width:4px;height:14px;
+    background:var(--green);
+    border-radius:2px;
+    box-shadow:0 0 10px rgba(143,206,0,.9);
+  }
+  .gtarp-card p{
+    font-size:13px;
+    line-height:1.65;
+    color:#c8c8d0;
+  }
+  .gtarp-card p b{color:#fff;font-weight:700;}
+  .gtarp-card ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+  }
+  .gtarp-card li{
+    font-size:12.5px;
+    color:#c8c8d0;
+    padding:4px 0;
+    padding-left:18px;
+    position:relative;
+    line-height:1.5;
+  }
+  .gtarp-card li::before{
+    content:'▸';
+    position:absolute;
+    left:0;
+    color:var(--green-soft);
+    font-weight:700;
+  }
+  .gtarp-card li b{color:#fff;}
+
+  .gtarp-cta{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-top:20px;
+    padding:14px 20px;
+    border-radius:14px;
+    background:linear-gradient(180deg, #a8e00a, #6aa100);
+    color:#000;
+    font-family:'Inter',sans-serif;
+    font-weight:800;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    font-size:13px;
+    text-decoration:none;
+    box-shadow:0 8px 24px rgba(143,206,0,.4), 0 0 0 1px rgba(255,255,255,.15) inset;
+    transition:transform .25s, box-shadow .25s;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .gtarp-cta:hover{
+    transform:translateY(-2px);
+    box-shadow:0 14px 36px rgba(143,206,0,.55), 0 0 0 1px rgba(255,255,255,.2) inset;
+  }
+  .gtarp-cta:active{transform:translateY(0);}
+  .gtarp-cta svg{
+    width:18px;height:18px;fill:currentColor;
+  }
+
+  .about{text-align:center;color:#a5a5b0;font-size:13.5px;line-height:1.8;padding:0 8px;}
+  .about .intro{color:#c8c8d0;font-size:14px;line-height:1.75;margin-bottom:6px;}
+  .about .intro b{color:#fff;font-weight:700;}
+  .about .facts{display:flex;flex-direction:column;gap:10px;margin-top:18px;text-align:left;}
+  .about .fact{
+    display:flex;gap:12px;padding:12px 14px;border-radius:12px;
+    background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.06);
+    font-size:12.5px;line-height:1.55;
+    transition:border-color .3s, background .3s, transform .3s;
+  }
+  .about .fact:hover{
+    border-color:rgba(225,29,46,.35);background:rgba(225,29,46,.04);transform:translateX(3px);
+  }
+  .about .fact .k{
+    flex:0 0 auto;color:var(--red-soft);font-weight:700;
+    font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;
+    padding-top:2px;min-width:100px;
+  }
+  .about .fact .v{color:#c8c8d0;}
+
+  .counter{
+    position:relative;z-index:1;
+    margin-top:28px;text-align:center;font-family:'Cinzel',serif;
+    font-size:14px;letter-spacing:3px;color:#6b6b78;
+  }
+  .counter span{
+    color:var(--red-soft);text-shadow:0 0 14px rgba(225,29,46,.85);
+    display:inline-block;min-width:46px;
+  }
+  .footer{
+    position:relative;z-index:1;
+    margin-top:14px;text-align:center;font-size:10.5px;letter-spacing:4px;
+    text-transform:uppercase;color:#3f3f49;
+  }
+
+  .toast{
+    position:fixed;bottom:32px;left:50%;
+    transform:translateX(-50%) translateY(120px);
+    background:linear-gradient(180deg, rgba(225,29,46,.96), rgba(160,15,30,.96));
+    color:#fff;padding:13px 24px;border-radius:30px;
+    font-size:12.5px;font-weight:700;letter-spacing:.8px;
+    box-shadow:0 16px 44px rgba(225,29,46,.5), 0 0 0 1px rgba(255,255,255,.15) inset;
+    opacity:0;pointer-events:none;
+    transition:opacity .35s, transform .35s cubic-bezier(.2,.8,.2,1), background .3s, box-shadow .3s;
+    z-index:1000;max-width:calc(100vw - 40px);text-align:center;
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  }
+  .toast.green{
+    background:linear-gradient(180deg, rgba(143,206,0,.96), rgba(90,130,0,.96));
+    box-shadow:0 16px 44px rgba(143,206,0,.5), 0 0 0 1px rgba(255,255,255,.15) inset;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{
+      animation-duration:.01ms !important;
+      animation-iteration-count:1 !important;
+      transition-duration:.01ms !important;
+    }
+  }
+
+  @media (max-width:480px){
+    body{padding:16px;}
+    .card{padding:38px 20px 26px;border-radius:22px;}
+    .name{font-size:25px;}
+    .avatar-wrap{width:110px;height:110px;}
+    .link{padding:13px 14px;font-size:14px;gap:12px;}
+    .quote{font-size:12.5px;}
+    .sound-toggle{top:10px;right:10px;width:30px;height:30px;}
+    .watermark-mask{width:180px;height:240px;bottom:-30px;right:-30px;}
+    .corner{width:16px;height:16px;}
+    .corner.tl{top:10px;left:10px;}
+    .corner.tr{top:10px;right:10px;}
+    .corner.bl{bottom:10px;left:10px;}
+    .corner.br{bottom:10px;right:10px;}
+    .tab{font-size:9px;letter-spacing:.5px;padding:8px 2px;gap:3px;}
+    .tab .tab-icon{width:14px;height:14px;}
+    .about .fact{flex-direction:column;gap:4px;}
+    .about .fact .k{min-width:0;}
+    .toast{bottom:20px;font-size:11.5px;padding:11px 20px;}
+    .gtarp-5{font-size:72px;}
+    .gtarp-rp{font-size:36px;}
+    .gtarp-logo-top{font-size:11px;letter-spacing:2.5px;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="orb o1"></div>
+  <div class="orb o2"></div>
+  <div class="orb o3"></div>
+
+  <main class="card">
+
+    <div class="corner tl"></div>
+    <div class="corner tr"></div>
+    <div class="corner bl"></div>
+    <div class="corner br"></div>
+
+    <svg class="watermark-mask" viewBox="0 0 200 280" aria-hidden="true">
+      <defs>
+        <radialGradient id="wmEye" cx="40%" cy="40%" r="60%">
+          <stop offset="0%" stop-color="#ff6b78"/>
+          <stop offset="50%" stop-color="#e11d2e"/>
+          <stop offset="100%" stop-color="#6a0812"/>
+        </radialGradient>
+        <linearGradient id="wmFace" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1c1c20"/>
+          <stop offset="100%" stop-color="#050507"/>
+        </linearGradient>
+        <linearGradient id="wmHair" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#b8b8c0"/>
+        </linearGradient>
+      </defs>
+      <path d="M100 15 Q55 40 42 100 Q32 150 35 200 L55 200 Q58 165 65 130 Q75 90 100 75 Q125 90 135 130 Q142 165 145 200 L165 200 Q168 150 158 100 Q145 40 100 15Z" fill="url(#wmHair)"/>
+      <path d="M100 75 Q52 90 45 145 Q42 200 58 235 Q78 258 100 258 Q122 258 142 235 Q158 200 155 145 Q148 90 100 75Z" fill="url(#wmFace)"/>
+      <ellipse cx="70" cy="165" rx="16" ry="11" fill="#050507"/>
+      <ellipse class="eye" cx="70" cy="165" rx="12" ry="8" fill="url(#wmEye)"/>
+      <ellipse cx="70" cy="165" rx="5" ry="4" fill="#ff3b4e"/>
+      <circle cx="72" cy="163" r="2" fill="#fff"/>
+      <path d="M75 220 Q100 230 125 220" stroke="#1a1a1e" stroke-width="2" fill="none"/>
+    </svg>
+
+    <button class="sound-toggle" id="soundToggle" aria-label="Звук" title="Звук вкл/выкл">
+      <svg class="on-icon" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+      <svg class="off-icon" viewBox="0 0 24 24"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+    </button>
+
+    <div class="avatar-wrap">
+      <div class="avatar">
+        <svg class="mask-svg" viewBox="0 0 200 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <radialGradient id="avEye" cx="40%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#ff6b78"/>
+              <stop offset="50%" stop-color="#e11d2e"/>
+              <stop offset="100%" stop-color="#6a0812"/>
+            </radialGradient>
+            <linearGradient id="avFace" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1c1c20"/>
+              <stop offset="100%" stop-color="#050507"/>
+            </linearGradient>
+            <linearGradient id="avHair" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="100%" stop-color="#b8b8c0"/>
+            </linearGradient>
+          </defs>
+          <path d="M100 15 Q55 40 42 100 Q32 150 35 200 L55 200 Q58 165 65 130 Q75 90 100 75 Q125 90 135 130 Q142 165 145 200 L165 200 Q168 150 158 100 Q145 40 100 15Z" fill="url(#avHair)"/>
+          <path d="M100 75 Q52 90 45 145 Q42 200 58 235 Q78 258 100 258 Q122 258 142 235 Q158 200 155 145 Q148 90 100 75Z" fill="url(#avFace)"/>
+          <ellipse cx="70" cy="165" rx="16" ry="11" fill="#050507"/>
+          <ellipse class="eye" cx="70" cy="165" rx="12" ry="8" fill="url(#avEye)"/>
+          <ellipse cx="70" cy="165" rx="5" ry="4" fill="#ff3b4e"/>
+          <circle cx="72" cy="163" r="2" fill="#fff"/>
+          <path d="M75 220 Q100 230 125 220" stroke="#1a1a1e" stroke-width="2" fill="none"/>
+        </svg>
+        <img src="avatar.jpg" alt="" onerror="this.remove()">
+      </div>
+    </div>
+
+    <h1 class="name">KANEKI KEN</h1>
+    <div class="handle" id="handle" title="Нажми чтобы скопировать">@kevinkiyvskiy</div>
+
+    <div class="tabs" role="tablist" id="tabs">
+      <div class="tab-slider" aria-hidden="true"></div>
+      <button class="tab active" data-tab="links" role="tab" aria-selected="true">
+        <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+        Ссылки
+      </button>
+      <button class="tab" data-tab="gtarp" role="tab" aria-selected="false">
+        <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+        GTA 5 RP
+      </button>
+      <button class="tab" data-tab="about" role="tab" aria-selected="false">
+        <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        kevinkiyvskiy
+      </button>
+    </div>
+
+    <!-- ===== ССЫЛКИ ===== -->
+    <section class="panel active" id="panel-links" role="tabpanel">
+      <p class="quote">«Я не могу позволить себе умереть.<br>Потому что я должен тебя защитить»</p>
+
+      <nav class="links">
+        <a class="link" href="https://t.me/kevinkyivskiy" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          <span class="label">Telegram-канал<small>тгк • посты • редукс</small></span>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="link" href="https://www.tiktok.com/@kevinkiyvskiy" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 0 1-2.59-2.59 2.59 2.59 0 0 1 2.59-2.59c.27 0 .53.05.78.13V9.4a5.68 5.68 0 0 0-.78-.05A5.68 5.68 0 0 0 4.18 15a5.68 5.68 0 0 0 5.68 5.68A5.68 5.68 0 0 0 15.54 15V9.01a7.35 7.35 0 0 0 4.28 1.38V7.3a4.29 4.29 0 0 1-3.22-1.48z"/></svg>
+          <span class="label">TikTok<small>@kevinkiyvskiy</small></span>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="link" href="https://www.youtube.com/@kevinkiyvskiy" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M23 12s0-3.4-.4-5c-.2-.9-.9-1.6-1.8-1.8C19.1 4.8 12 4.8 12 4.8s-7.1 0-8.8.4c-.9.2-1.6.9-1.8 1.8C1 8.6 1 12 1 12s0 3.4.4 5c.2.9.9 1.6 1.8 1.8 1.7.4 8.8.4 8.8.4s7.1 0 8.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.6.4-5 .4-5zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg>
+          <span class="label">YouTube<small>видео • нарезки</small></span>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="link" href="https://www.twitch.tv/kevinkiyvskiy" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
+          <span class="label">Twitch<small>стримы • live</small></span>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="link gta" href="#" data-placeholder="gta-rp-tab">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+          <span class="label">GTA 5 RP<small>проект • играть</small></span>
+          <span class="arrow">→</span>
+        </a>
+      </nav>
+    </section>
+
+    <!-- ===== GTA 5 RP ===== -->
+    <section class="panel" id="panel-gtarp" role="tabpanel">
+
+      <div class="gtarp-hero">
+        <div class="gtarp-logo">
+          <span class="gtarp-logo-top">grand theft auto</span>
+          <div class="gtarp-logo-main">
+            <span class="gtarp-5">5</span>
+            <span class="gtarp-rp">RP</span>
+          </div>
+        </div>
+        <p class="gtarp-tagline">Погрузись в Лос-Сантос</p>
+      </div>
+
+      <div class="gtarp-info">
+
+        <div class="gtarp-card">
+          <h3>Что это?</h3>
+          <p>
+            <b>GTA 5 RP</b> — это ролевой проект на базе GTA V, где ты создаёшь
+            персонажа и живёшь его жизнью в Лос-Сантосе. Никаких скриптовых
+            миссий — только ты, город и другие игроки.
+          </p>
+        </div>
+
+        <div class="gtarp-card">
+          <h3>Как начать?</h3>
+          <ul>
+            <li>Купи <b>GTA V</b> (Steam / Epic / Rockstar)</li>
+            <li>Скачай <b>лаунчер GTA 5 RP</b></li>
+            <li>Выбери сервер и создай <b>персонажа</b></li>
+            <li>Играй и развивайся</li>
+          </ul>
+        </div>
+
+        <div class="gtarp-card">
+          <h3>Что внутри?</h3>
+          <ul>
+            <li><b>Работа</b> и карьера — от таксиста до директора</li>
+            <li><b>Бизнес</b> — кафе, автомойки, магазины</li>
+            <li><b>Полиция</b>, медики, банды и мафия</li>
+            <li><b>Семья</b>, дома, машины, тюнинг</li>
+            <li><b>Ивенты</b>, конкурсы и движуха</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Кнопка "Скачать лаунчер" — ведёт на официальный сайт gta5rp.com -->
+      <a class="gtarp-cta" href="https://gta5rp.com/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
+        Скачать лаунчер
+      </a>
+
+    </section>
+
+    <!-- ===== KEVINKIYVSKIY ===== -->
+    <section class="panel" id="panel-about" role="tabpanel">
+      <p class="quote">«Я не герой. Я просто тот,<br>кто не может сидеть сложа руки»</p>
+
+      <div class="about">
+        <div class="intro">
+          Привет! Меня зовут <b>Олег</b>.<br>
+          Родом из <b>Украины</b>, сейчас живу в <b>Швейцарии</b>.<br>
+          Мне <b>18 лет</b>. В сети я — <b>kevinkiyvskiy</b>.
+        </div>
+
+        <div class="facts">
+          <div class="fact"><span class="k">Имя</span><span class="v">Олег</span></div>
+          <div class="fact"><span class="k">Ник</span><span class="v">kevinkiyvskiy</span></div>
+          <div class="fact"><span class="k">Родом из</span><span class="v">Украина 🇺🇦</span></div>
+          <div class="fact"><span class="k">Живу</span><span class="v">Швейцария 🇨🇭</span></div>
+          <div class="fact"><span class="k">Возраст</span><span class="v">18 лет</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="counter">1000 − 7 = <span id="cnt">1000</span></div>
+    <div class="footer">Tokyo Ghoul • 東京喰種</div>
+
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ===== СЧЁТЧИК ===== */
+  const cnt = document.getElementById('cnt');
+  let n = 1000;
+  setInterval(() => {
+    n = (n <= 7) ? 1000 : n - 7;
+    cnt.textContent = n;
+  }, 95);
+
+  /* ===== TOAST ===== */
+  const toastEl = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg, green){
+    toastEl.textContent = msg;
+    toastEl.classList.toggle('green', !!green);
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  }
+
+  /* ===== ЗВУК ===== */
+  const AudioCtx = window.AudioContext || window.webkitAudioContext;
+  let audioCtx = null;
+  let soundEnabled = true;
+
+  function ensureAudio(){
+    if (!AudioCtx) return null;
+    if (!audioCtx){
+      try { audioCtx = new AudioCtx(); } catch(e){ return null; }
+    }
+    if (audioCtx.state === 'suspended'){
+      audioCtx.resume().catch(() => {});
+    }
+    return audioCtx;
+  }
+
+  function tone(opts){
+    if (!soundEnabled) return;
+    const ctx = ensureAudio();
+    if (!ctx || ctx.state === 'closed') return;
+    const {freq, endFreq, type='sine', duration=0.08, gain=0.05, when=0} = opts;
+    const now = ctx.currentTime + when;
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, now);
+    if (endFreq) osc.frequency.exponentialRampToValueAtTime(endFreq, now + duration);
+    g.gain.setValueAtTime(0, now);
+    g.gain.linearRampToValueAtTime(gain, now + 0.006);
+    g.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+    osc.connect(g); g.connect(ctx.destination);
+    osc.start(now); osc.stop(now + duration + 0.03);
+  }
+
+  let lastHover = 0;
+  function playHover(){
+    const now = Date.now();
+    if (now - lastHover < 80) return;
+    lastHover = now;
+    tone({freq:700, endFreq:1100, duration:0.055, gain:0.035});
+  }
+  function playClick(){
+    tone({freq:220, endFreq:80, type:'triangle', duration:0.14, gain:0.08});
+    tone({freq:1600, endFreq:900, duration:0.04, gain:0.028, when:0.005});
+  }
+  function playToggle(){ tone({freq:420, endFreq:640, duration:0.09, gain:0.05}); }
+  function playTab(){ tone({freq:520, endFreq:780, duration:0.07, gain:0.045}); }
+
+  document.addEventListener('pointerdown', ensureAudio, {once:true});
+  document.addEventListener('keydown', ensureAudio, {once:true});
+
+  /* ===== MUTE ===== */
+  const soundToggle = document.getElementById('soundToggle');
+  try {
+    if (localStorage.getItem('kg-sound') === '0'){
+      soundEnabled = false;
+      soundToggle.classList.add('muted');
+    }
+  } catch(e){}
+
+  soundToggle.addEventListener('click', () => {
+    soundEnabled = !soundEnabled;
+    soundToggle.classList.toggle('muted', !soundEnabled);
+    if (soundEnabled){ ensureAudio(); playToggle(); }
+    try { localStorage.setItem('kg-sound', soundEnabled ? '1' : '0'); } catch(e){}
+  });
+
+  /* ===== ВКЛАДКИ + СЛАЙДЕР ===== */
+  const tabsEl = document.getElementById('tabs');
+  const slider = tabsEl.querySelector('.tab-slider');
+  const tabs = tabsEl.querySelectorAll('.tab');
+  const panels = document.querySelectorAll('.panel');
+
+  function moveSlider(tab){
+    const tabsRect = tabsEl.getBoundingClientRect();
+    const tabRect = tab.getBoundingClientRect();
+    const offset = tabRect.left - tabsRect.left - 1;
+    slider.style.width = tabRect.width + 'px';
+    slider.style.transform = `translateX(${offset}px)`;
+  }
+
+  function activateTab(tab){
+    const target = tab.dataset.tab;
+    tabs.forEach(t => {
+      const active = t === tab;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + target));
+    tabsEl.classList.toggle('green', target === 'gtarp');
+    moveSlider(tab);
+    playTab();
+  }
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('mouseenter', playHover);
+    tab.addEventListener('click', () => activateTab(tab));
+    tab.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight'){
+        const next = tabs[(i + 1) % tabs.length];
+        next.focus(); activateTab(next);
+      } else if (e.key === 'ArrowLeft'){
+        const prev = tabs[(i - 1 + tabs.length) % tabs.length];
+        prev.focus(); activateTab(prev);
+      }
+    });
+  });
+
+  slider.style.transition = 'none';
+  requestAnimationFrame(() => {
+    const active = tabsEl.querySelector('.tab.active');
+    if (active) moveSlider(active);
+    requestAnimationFrame(() => { slider.style.transition = ''; });
+  });
+
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const active = tabsEl.querySelector('.tab.active');
+      if (active) moveSlider(active);
+    }, 100);
+  });
+
+  /* ===== ССЫЛКИ ===== */
+  document.querySelectorAll('.link, .gtarp-cta').forEach(link => {
+    link.addEventListener('mouseenter', playHover);
+    link.addEventListener('click', (e) => {
+      playClick();
+      const rect = link.getBoundingClientRect();
+      const ripple = document.createElement('span');
+      ripple.className = 'ripple';
+      ripple.style.left = (e.clientX - rect.left) + 'px';
+      ripple.style.top  = (e.clientY - rect.top)  + 'px';
+      link.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 620);
+
+      const ph = link.dataset.placeholder;
+
+      if (ph === 'gta-rp-tab'){
+        e.preventDefault();
+        const gtarpTab = tabsEl.querySelector('.tab[data-tab="gtarp"]');
+        if (gtarpTab) activateTab(gtarpTab);
+      }
+    });
+  });
+
+  /* ===== КОПИРОВАТЬ НИК ===== */
+  const handleEl = document.getElementById('handle');
+  handleEl.addEventListener('click', async () => {
+    playClick();
+    const text = '@kevinkiyvskiy';
+    try {
+      if (navigator.clipboard && window.isSecureContext){
+        await navigator.clipboard.writeText(text);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      showToast('Скопировано: ' + text);
+    } catch(err){
+      showToast('Не удалось скопировать');
+    }
+  });
+
+})();
+</script>
+
+</body>
+</html>
